@@ -107,19 +107,21 @@ No time for 511 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [Coding agents](#coding-agents) · 73<br><sub>[Terminal agents](#terminal-agents) · [Editor and IDE agents](#editor-and-ide-agents) · [Autonomous software engineers](#autonomous-software-engineers) · [Prompt-to-app builders](#prompt-to-app-builders) · [Rebuilt and dissected agents](#rebuilt-and-dissected-agents)</sub>
-- [Pi and Herdr](#pi-and-herdr) · 52<br><sub>[Pi ecosystem](#pi-ecosystem) · [Herdr ecosystem](#herdr-ecosystem)</sub>
-- [Setups and mods](#setups-and-mods) · 61<br><sub>[Claude Code setups and frameworks](#claude-code-setups-and-frameworks) · [Claude Code hooks, status lines and mods](#claude-code-hooks-status-lines-and-mods) · [Codex and OpenCode add-ons](#codex-and-opencode-add-ons) · [Copilot, Cursor, Gemini and Antigravity add-ons](#copilot-cursor-gemini-and-antigravity-add-ons)</sub>
-- [Accounts and usage](#accounts-and-usage) · 28<br><sub>[Account and provider switchers](#account-and-provider-switchers) · [Usage, quota and cost monitors](#usage-quota-and-cost-monitors)</sub>
-- [Parallel agents](#parallel-agents) · 81<br><sub>[Parallel worktrees and boards](#parallel-worktrees-and-boards) · [Desktop and web workbenches](#desktop-and-web-workbenches) · [Mobile and web access](#mobile-and-web-access) · [Background and cloud runners](#background-and-cloud-runners) · [Councils and second opinions](#councils-and-second-opinions)</sub>
-- [Specs, loops and factories](#specs-loops-and-factories) · 67<br><sub>[Specs and task plans](#specs-and-task-plans) · [Plans and task trackers for agents](#plans-and-task-trackers-for-agents) · [Agent loops](#agent-loops) · [Software factories](#software-factories)</sub>
-- [Review, tests and provenance](#review-tests-and-provenance) · 46<br><sub>[AI code review](#ai-code-review) · [Testing and QA agents](#testing-and-qa-agents) · [Sessions and provenance](#sessions-and-provenance)</sub>
-- [Code context](#code-context) · 67<br><sub>[Code graphs and intelligence](#code-graphs-and-intelligence) · [Semantic code search](#semantic-code-search) · [Repo packers and live docs](#repo-packers-and-live-docs) · [Token savers](#token-savers)</sub>
-- [Guides and lists](#guides-and-lists) · 36<br><sub>[Claude Code guides](#claude-code-guides) · [Codex and Copilot guides](#codex-and-copilot-guides) · [Harness and context engineering](#harness-and-context-engineering) · [Vibe coding](#vibe-coding)</sub>
+- [Coding agents](#coding-agents) · 73 · AI OS 5/5<br><sub>[Terminal agents](#terminal-agents) · [Editor and IDE agents](#editor-and-ide-agents) · [Autonomous software engineers](#autonomous-software-engineers) · [Prompt-to-app builders](#prompt-to-app-builders) · [Rebuilt and dissected agents](#rebuilt-and-dissected-agents)</sub>
+- [Pi and Herdr](#pi-and-herdr) · 52 · AI OS 2/5<br><sub>[Pi ecosystem](#pi-ecosystem) · [Herdr ecosystem](#herdr-ecosystem)</sub>
+- [Setups and mods](#setups-and-mods) · 61 · AI OS 5/5<br><sub>[Claude Code setups and frameworks](#claude-code-setups-and-frameworks) · [Claude Code hooks, status lines and mods](#claude-code-hooks-status-lines-and-mods) · [Codex and OpenCode add-ons](#codex-and-opencode-add-ons) · [Copilot, Cursor, Gemini and Antigravity add-ons](#copilot-cursor-gemini-and-antigravity-add-ons)</sub>
+- [Accounts and usage](#accounts-and-usage) · 28 · AI OS 4/5<br><sub>[Account and provider switchers](#account-and-provider-switchers) · [Usage, quota and cost monitors](#usage-quota-and-cost-monitors)</sub>
+- [Parallel agents](#parallel-agents) · 81 · AI OS 4/5<br><sub>[Parallel worktrees and boards](#parallel-worktrees-and-boards) · [Desktop and web workbenches](#desktop-and-web-workbenches) · [Mobile and web access](#mobile-and-web-access) · [Background and cloud runners](#background-and-cloud-runners) · [Councils and second opinions](#councils-and-second-opinions)</sub>
+- [Specs, loops and factories](#specs-loops-and-factories) · 67 · AI OS 4/5<br><sub>[Specs and task plans](#specs-and-task-plans) · [Plans and task trackers for agents](#plans-and-task-trackers-for-agents) · [Agent loops](#agent-loops) · [Software factories](#software-factories)</sub>
+- [Review, tests and provenance](#review-tests-and-provenance) · 46 · AI OS 5/5<br><sub>[AI code review](#ai-code-review) · [Testing and QA agents](#testing-and-qa-agents) · [Sessions and provenance](#sessions-and-provenance)</sub>
+- [Code context](#code-context) · 67 · AI OS 3/5<br><sub>[Code graphs and intelligence](#code-graphs-and-intelligence) · [Semantic code search](#semantic-code-search) · [Repo packers and live docs](#repo-packers-and-live-docs) · [Token savers](#token-savers)</sub>
+- [Guides and lists](#guides-and-lists) · 36 · AI OS 3/5<br><sub>[Claude Code guides](#claude-code-guides) · [Codex and Copilot guides](#codex-and-copilot-guides) · [Harness and context engineering](#harness-and-context-engineering) · [Vibe coding](#vibe-coding)</sub>
 
 ## Coding agents
 
 The agents that read, write and ship code with you.
+
+**AI OS Rating 5/5 · Core.** Claude Code and Codex are the crew of myOS.
 
 ### Terminal agents
 
@@ -215,6 +217,8 @@ The agents that read, write and ship code with you.
 
 Pi, a hackable coding agent, and Herdr, a terminal workspace for agents, each with its own plugins.
 
+**AI OS Rating 2/5 · Niche.** Pi and Herdr are alternatives to watch, not in use.
+
 ### Pi ecosystem
 
 - **[pi](https://github.com/earendil-works/pi)** `★ 122.3k` · **Top pick.** Agent toolkit with a unified LLM API, agent loop, TUI and the pi coding agent CLI.
@@ -278,6 +282,8 @@ Pi, a hackable coding agent, and Herdr, a terminal workspace for agents, each wi
 ## Setups and mods
 
 Configs, hooks and ports that make a harness yours.
+
+**AI OS Rating 5/5 · Core.** Hooks, mods and status lines are how the cockpit is built.
 
 ### Claude Code setups and frameworks
 
@@ -358,6 +364,8 @@ Configs, hooks and ports that make a harness yours.
 
 Switch accounts and watch the bill.
 
+**AI OS Rating 4/5 · Strong.** Plan limits and cost decide what agents may do.
+
 ### Account and provider switchers
 
 - **[cc-switch](https://github.com/farion1231/cc-switch)** `★ 154.9k` · **Top pick.** Cross-platform desktop app that switches providers and configs for Claude Code, Codex and OpenCode.
@@ -397,6 +405,8 @@ Switch accounts and watch the bill.
 ## Parallel agents
 
 Run many coding agents at once without losing track.
+
+**AI OS Rating 4/5 · Strong.** Parallel sessions are daily reality, tracking them matters.
 
 ### Parallel worktrees and boards
 
@@ -500,6 +510,8 @@ Run many coding agents at once without losing track.
 
 Turn agents into a repeatable delivery pipeline.
 
+**AI OS Rating 4/5 · Strong.** Spec, loop and verify turns agents into a pipeline.
+
 ### Specs and task plans
 
 - **[spec-kit](https://github.com/github/spec-kit)** `★ 150k` · **Top pick.** Toolkit for spec-driven development with coding agents.
@@ -585,6 +597,8 @@ Turn agents into a repeatable delivery pipeline.
 
 Catch what agents wrote before it ships.
 
+**AI OS Rating 5/5 · Core.** Nothing merges unchecked: tests, review and provenance.
+
 ### AI code review
 
 - **[open-code-review](https://github.com/alibaba/open-code-review)** `★ 52.7k` · **Top pick.** Alibaba's code review tool that combines deterministic pipelines with an LLM agent.
@@ -645,6 +659,8 @@ Catch what agents wrote before it ships.
 ## Code context
 
 Feed agents the code and docs they need.
+
+**AI OS Rating 3/5 · Useful.** Helps on large codebases, myOS repos stay small.
 
 ### Code graphs and intelligence
 
@@ -731,6 +747,8 @@ Feed agents the code and docs they need.
 
 Guides, courses and curated lists for working with coding agents.
 
+**AI OS Rating 3/5 · Useful.** Good for learning, less for running the system.
+
 ### Claude Code guides
 
 - **[awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)** `★ 58.1k` · **Top pick.** Curated list of skills, agents, status lines, plugins and tooling for Claude Code.
@@ -805,6 +823,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 16 archived repos are left out.
 
