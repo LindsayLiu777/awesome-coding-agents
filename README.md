@@ -474,6 +474,8 @@ Run many coding agents at once without losing track.
 
 ### Mobile and web access
 
+- **[Alook](https://github.com/alookai/alook)** · Shared channels for people and locally running coding agents to coordinate work.
+
 - **[claudecodeui](https://github.com/siteboon/claudecodeui)** `★ 14.6k` · **Top pick.** Open-source web UI to run and manage Claude Code, Codex, Cursor CLI and OpenCode remotely.
 - **[hapi](https://github.com/tiann/hapi)** `★ 5.4k` · App to run and watch Codex, Claude Code, OpenCode and other coding agents from anywhere.
 - **[vibetunnel](https://github.com/amantus-ai/vibetunnel)** `★ 4.7k` · Turns any browser into a terminal so you can command your agents on the go.
